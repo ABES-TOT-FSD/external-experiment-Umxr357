@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Responsive Navbar</title>
+
+
+</head>
+
+<body>
+
+<center>
+<h3>Responsive Navbar</h3>
+</center>
+
+<nav class="navbar">
+  <div class="logo">ShopEasy</div>
+
+  <input type="checkbox" id="toggle">
+  <label for="toggle" class="menu">Menu</label>
+
+  <ul class="nav-links">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Email</a></li>
+    <li><a href="#">Address</a></li>
+  </ul>
+</nav>
+<p><b>MOHD UMAR</b></p>
+<p>2503201000728</p>
+<style>
+*{
+  padding:0;
+  margin:0;
+}
+
+body{
+  font-family:Poppins,sans-serif;
+}
+
+.navbar{
+  background-color:white;
+  border:2px solid black;
+  padding:10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:relative;
+}
+
+.logo{
+  font-weight:bold;
+  padding:5px;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+
+.nav-links li a{
+  background-color:cornflowerblue;
+  text-decoration:none;
+  font-size:18px;
+  color:white;
+  padding:5px 10px;
+}
+
+
+#toggle{
+  display:none;
+}
+
+
+.menu{
+  display:none;
+  font-size:20px;
+  cursor:pointer;
+}
+
+@media(max-width:600px){
+
+  .menu{
+    display:block;
+  }
+
+  .nav-links{
+    position:absolute;
+    top:60px;
+    left:0;
+    width:100%;
+    background-color:white;
+    flex-direction:column;
+    text-align:center;
+    display:none;
+  }
+
+  .nav-links li{
+    padding:10px 0;
+  }
+
+
+</style>
+
+
+</html>
